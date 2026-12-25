@@ -4,6 +4,7 @@
   "description": "<!-- omgithub:readme:start --> ## 🚀 Build, play, and remix with OMGithub",
   "main": "index.js",
   "scripts": {
+    "build": "node -e \"const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});for(const file of ['index.html','game.js'])fs.copyFileSync(file,'dist/'+file)\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -20,5 +21,8 @@
   "homepage": "https://github.com/OKIKOG2115YT2137HO69BDG420/PlayGround#readme",
   "dependencies": {
     "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
   }
 }
