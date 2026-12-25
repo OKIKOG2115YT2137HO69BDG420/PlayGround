@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="PHONEDLE — the daily smartphone brand guessing game.">
+  <title>PHONEDLE — Guess the brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a id="brandLockup" class="brand-lockup" href="#" aria-label="Phonedle home">
+        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-name">PHONE<span>DLE</span><small>THE SMARTER WORD GAME</small></span>
+      </a>
+      <nav class="top-actions" aria-label="Game options">
+        <button class="icon-btn" id="helpButton" aria-label="How to play" title="How to play"><span class="question-icon">?</span></button>
+        <button class="icon-btn" id="statsButton" aria-label="Statistics" title="Statistics"><svg viewBox="0 0 24 24"><path d="M4 19V9m5 10V5m5 14v-7m5 7V3"/></svg></button>
+        <button class="icon-btn" id="soundButton" aria-label="Toggle sound" title="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M17 9a5 5 0 0 1 0 6m2-9a9 9 0 0 1 0 12"/></svg></button>
+        <button class="icon-btn" id="settingsButton" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/><path d="m19.4 15 .1.1a1.7 1.7 0 1 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 1 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 1 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 1 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 1 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 1 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 1 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 1 1 0 3.4h-.2a1.7 1.7 0 0 0-1.1 2.9Z" transform="translate(1 2) scale(.92)"/></svg></button>
+        <button class="avatar" id="profileButton" aria-label="Player profile">P</button>
+      </nav>
+    </header>
+
+    <main class="main-layout">
+      <section class="game-column">
+        <div class="eyebrow-row"><span class="live-dot"></span><span id="roundLabel">TODAY’S CHALLENGE</span><span class="date-chip" id="dateLabel"></span></div>
+        <div class="title-row"><div><h1 id="pageTitle">Name that<br><span>phone brand.</span></h1><p class="subtitle" id="pageSubtitle">Six guesses. One iconic name. How well do you know your tech?</p></div><div class="hero-device" aria-hidden="true"><div class="device-glow"></div><div class="phone"><div class="phone-island"></div><div class="phone-screen"><div class="screen-orbit orbit-a"></div><div class="screen-orbit orbit-b"></div><div class="screen-glyph">✳</div><div class="screen-line"></div><div class="screen-dots"><i></i><i></i><i></i></div></div></div><span class="spark spark-a">✳</span><span class="spark spark-b">✦</span></div></div>
+
+        <div class="mode-tabs" role="tablist" aria-label="Game mode">
+          <button class="mode-tab active" data-mode="daily" role="tab"><span class="tab-icon">◷</span><span id="dailyTab">Daily</span></button>
+          <button class="mode-tab" data-mode="classic" role="tab"><span class="tab-icon">↻</span><span id="classicTab">Classic</span></button>
+          <button class="mode-tab" data-mode="hard" role="tab"><span class="tab-icon">⌁</span><span id="hardTab">Hard</span><span class="tiny-lock">PRO</span></button>
+          <button class="mode-tab" data-mode="logo" role="tab"><span class="tab-icon">◇</span><span id="logoTab">Logo</span></button>
+          <button class="mode-tab" data-mode="model" role="tab"><span class="tab-icon">▣</span><span id="modelTab">Model</span></button>
+        </div>
+
+        <div class="game-card">
+          <div class="game-card-head"><div class="challenge-meta"><span class="round-number" id="roundNumber"># 001</span><span class="meta-divider">/</span><span id="modeName">DAILY BRAND</span></div><div class="attempts"><span class="attempt-icon">▦</span><span id="attemptsText">6 guesses left</span></div></div>
+          <div class="clue-row"><span class="clue-icon" id="clueIcon">✦</span><span id="clueText">Known for its bold colors and a camera-first approach.</span><button class="hint-button" id="hintButton"><span>✧</span><span id="hintLabel">Get a hint</span><span class="hint-count" id="hintCount">1</span></button></div>
+          <div class="board-wrap"><div class="board" id="board" aria-label="Guess board"></div><div class="logo-prompt hidden" id="logoPrompt"><div class="logo-emblem" id="logoEmblem">?</div><span id="logoCaption">A logo, a legacy.</span></div></div>
+          <div class="message" id="message" role="status" aria-live="polite"></div>
+          <div class="keyboard" id="keyboard" aria-label="On-screen keyboard"></div>
+          <div class="game-footer"><span><span class="keycap">↵</span> <span id="enterHint">ENTER TO SUBMIT</span></span><span><span class="keycap">⌫</span> <span id="deleteHint">DELETE</span></span><button class="share-link" id="shareButton"><span>↗</span> <span id="shareLabel">Share result</span></button></div>
+        </div>
+        <div class="below-game"><span class="secure-dot"></span><span id="footerNote">A fresh puzzle every day · Your progress stays on this device</span><button id="newGameButton" class="text-button">New round <span>↗</span></button></div>
+      </section>
+
+      <aside class="side-column">
+        <div class="stat-card streak-card"><div class="card-overline"><span id="streakLabel">YOUR STREAK</span><span class="flame">↗</span></div><div class="streak-main"><strong id="streakValue">0</strong><span id="dayUnit">days</span><div class="streak-sparkline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="card-foot"><span id="streakFoot">Play today to start your streak</span><span class="trend">+0%</span></div></div>
+        <div class="stat-card stats-card"><div class="card-heading"><div><div class="card-overline" id="statsOverline">AT A GLANCE</div><h2 id="statsHeading">Your stats</h2></div><button class="mini-arrow" id="openStatsLink" aria-label="Open detailed statistics">↗</button></div><div class="stats-grid"><div><strong id="playedValue">0</strong><span id="playedLabel">Played</span></div><div><strong id="winValue">0<span class="percent">%</span></strong><span id="winLabel">Win rate</span></div><div><strong id="bestValue">0</strong><span id="bestLabel">Best streak</span></div><div><strong id="avgValue">–</strong><span id="avgLabel">Avg. guesses</span></div></div><div class="distribution"><div class="distribution-head"><span id="distributionLabel">GUESS DISTRIBUTION</span><span id="totalWins">0 wins</span></div><div class="bars" id="distributionBars"></div></div></div>
+        <div class="tip-card"><div class="tip-icon">✳</div><div><div class="card-overline" id="tipOverline">A LITTLE TIP</div><p id="tipText">Start with a word rich in vowels. The rest is deduction.</p></div></div>
+        <div class="side-bottom"><span class="mini-brand-mark">P.</span><span id="sideTagline">Made for the curious.</span><button id="languageQuick" class="language-quick">EN <span>⌄</span></button></div>
+      </aside>
+    </main>
+    <footer class="site-footer"><span>PHONEDLE <span class="footer-dash">/</span> <span id="footerCredit">A tiny game for big phone people.</span></span><span class="footer-right"><span class="online-indicator"></span><span id="savedLabel">PROGRESS SAVED LOCALLY</span></span></footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-kicker" id="modalKicker">PHONEDLE GUIDE</div><h2 id="modalTitle">How to play</h2><div class="modal-content" id="modalContent"></div><button class="primary-button" id="modalAction">LET’S PLAY <span>↗</span></button></section>
+  </div>
+</body>
+</html>
