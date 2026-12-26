@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>WARZONE // Tactical Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="canvas"></canvas>
+  <div id="vignette"></div>
+  <header id="topbar">
+    <div class="brand"><div class="hex">W</div><div><b>WARZONE</b><small>TACTICAL ARENA</small></div></div>
+    <nav id="nav"><button class="active" data-page="play">GRAJ</button><button data-page="modes">TRYBY</button><button data-page="loadout">WYPOSAŻENIE</button><button data-page="rank">RANKINGI</button></nav>
+    <div class="account"><span class="coin">◆ 12,450</span><div class="avatar">VX</div><b>VEX</b><span class="lvl">LV.32</span></div>
+  </header>
+
+  <main id="home">
+    <aside class="side-left">
+      <button class="modecard selected" data-mode="tdm"><span class="tag">POPULARNE</span><strong>TEAM DEATHMATCH</strong><small>5 vs 5 • 10 min</small></button>
+      <button class="modecard" data-mode="br"><span class="tag orange">ROYAL</span><strong>BATTLE ROYALE</strong><small>Solo • 100 graczy</small></button>
+      <button class="modecard" data-mode="gun"><span class="tag blue">ARENA</span><strong>GUN GAME</strong><small>Race to the top</small></button>
+      <button class="modecard" data-mode="zombie"><span class="tag red">SURVIVAL</span><strong>ZOMBIE INVASION</strong><small>4-player co-op</small></button>
+    </aside>
+    <section class="hero">
+      <div class="operation"><span>SEASON 08</span><b>OPERATION: SHADOW</b></div>
+      <div class="playpanel">
+        <div><small>TRYB WYBRANY</small><h1 id="selectedMode">TEAM DEATHMATCH</h1><p id="modeInfo">Miasto Vanta • Obustronna walka 5v5</p></div>
+        <button id="playBtn" class="playbtn"><span>GRAJ</span><small>POBIERAJ BEZPIECZNIE</small></button>
+      </div>
+    </section>
+  </main>
+
+  <section id="modesPage" class="page"><h2>TRYBY GRY</h2><div id="modeGrid"></div></section>
+  <section id="loadoutPage" class="page"><h2>WYPOSAŻENIE</h2><div class="loadout"><div class="gun-view"><div class="gun-name" id="gunName">M4 // ASSAULT</div><div class="gun-art">▰▬▰══</div></div><div class="stats"><p>Obrażenia <b id="dmg">72</b></p><div><i style="width:72%"></i></div><p>Celność <b>68</b></p><div><i style="width:68%"></i></div><p>Odrzut <b>41</b></p><div><i style="width:41%"></i></div><p>Szybkostrzelność <b>84</b></p><div><i style="width:84%"></i></div></div><div class="weapons"><button class="weap active" data-gun="M4 // ASSAULT">AR-4</button><button class="weap" data-gun="P90 // SMG">P-90</button><button class="weap" data-gun="RAPTOR // SNIPER">RAPTOR</button><button class="weap" data-gun="FUSION // MEGA">MEGA FUSION</button></div></div></section>
+  <section id="rankPage" class="page"><h2>RANKINGI SEZONU</h2><div class="ranklist"><div><b>1</b><span>PHANTOM-7</span><em>24,890</em></div><div><b>2</b><span>NIGHTHAWK</span><em>23,440</em></div><div><b>3</b><span>VEX</span><em>22,910</em></div></div></section>
+
+  <section id="gameHud">
+    <div id="crosshair"><i></i><i></i><i></i><i></i></div>
+    <div id="damageFlash"></div>
+    <div class="hudtop"><div id="teamScore">ALPHA <b>0</b></div><div id="objective">ELIMINACJE <b>0</b></div><div id="enemyScore"><b>0</b> OMEGA</div></div>
+    <div class="health"><small>ZDROWIE</small><div><i id="hpbar"></i></div><b id="hp">100</b></div>
+    <div class="ammo"><small id="weaponName">AR-4</small><b id="ammo">30</b><span>/ 120</span><small id="fireMode">AUTO</small></div>
+    <div id="killfeed"></div>
+    <button id="pauseBtn">Ⅱ</button>
+  </section>
+
+  <div id="mobileControls"><div id="stick"><i></i></div><button id="jumpBtn">↑</button><button id="reloadBtn">↻</button><button id="fireBtn">FIRE</button><button id="adsBtn">ADS</button></div>
+  <div id="matchEnd"><h2 id="endTitle">Zwycięstwo</h2><p id="endScore">12 eliminacji</p><button id="backBtn">POWRÓT DO MENU</button></div>
+</div>
+<script src="game.js"></script>
+</body></html>
