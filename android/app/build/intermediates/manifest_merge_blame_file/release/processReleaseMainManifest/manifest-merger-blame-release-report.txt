@@ -1,0 +1,51 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.warzone.tacticalarena"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:5-67
+11-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:22-64
+12
+13    <application
+13-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:3:5-19:19
+14        android:allowBackup="true"
+14-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:8:9-35
+15        android:extractNativeLibs="false"
+16        android:hardwareAccelerated="true"
+16-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:7:9-43
+17        android:label="Warzone Tactical"
+17-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:9-41
+18        android:theme="@style/AppTheme"
+18-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:5:9-40
+19        android:usesCleartextTraffic="true" >
+19-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:9-44
+20        <activity
+20-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:9:9-18:20
+21            android:name="com.warzone.tacticalarena.MainActivity"
+21-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:10:13-41
+22            android:configChanges="orientation|screenSize|keyboardHidden"
+22-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:13:13-74
+23            android:exported="true"
+23-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:11:13-36
+24            android:screenOrientation="landscape" >
+24-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:12:13-50
+25            <intent-filter>
+25-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:14:13-17:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:15:17-69
+26-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:15:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:16:17-77
+28-->/home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:16:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>
