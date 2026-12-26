@@ -1,0 +1,2 @@
+com.warzone.tacticalarena:style/AppTheme = 0x7f020000
+com.warzone.tacticalarena:mipmap/ic_launcher = 0x7f010000
