@@ -1,6 +1,0 @@
-{
-  "name": "warzone-tactical-arena",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": { "start": "npx --yes serve -l 3002 .", "dev": "npx --yes serve -l 3002 ." }
-}
